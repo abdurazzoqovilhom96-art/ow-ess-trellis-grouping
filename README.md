@@ -75,7 +75,10 @@ distributed separately (Release). Verify it before extraction, then use
 - Proofs: `docs/proofs.md`, `docs/graph_proofs.md`. Prior art: `docs/prior_art.md`.
 - Limitations and open cases: `docs/review.md`, `docs/ISSUE_REGISTER.csv`.
 
-## License and rights
-No license is granted yet. See `docs/NOTICES.md`: the legacy code is adapted
-from OW-ESS V7.1 and redistribution rights are for the rights holders to
-confirm. Add a `LICENSE` file only after that decision.
+## License
+Released under the MIT License, see `LICENSE`. This includes the reference code
+adapted from OW-ESS V7.1.
+
+`docs/NOTICES.md` and its copy in the sealed result predate this license and say
+that no public license is granted. They are kept unchanged because their SHA-256
+digests are recorded; the `LICENSE` file supersedes that statement.
