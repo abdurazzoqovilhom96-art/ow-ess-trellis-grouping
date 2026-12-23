@@ -1,0 +1,15 @@
+\begin{table}[htbp]\centering\small
+\caption{Paired costs per word in nanoseconds}\label{tab:T06}
+\setlength{\tabcolsep}{4pt}\begin{tabular}{rrrrrrrr}\toprule
+n & Operation & Pairs & G & U & Paired & Low & High \\ \midrule
+10 & rank & 12 & 2342.53 & 2348.29 & 10.64 & -53.56 & 79.10 \\
+10 & unrank & 12 & 1118.12 & 1137.84 & -7.08 & -50.98 & 18.31 \\
+18 & rank & 12 & 3988.28 & 3983.15 & 8.69 & -28.52 & 16.46 \\
+18 & unrank & 12 & 1840.58 & 1839.01 & -6.35 & -41.16 & 15.67 \\
+34 & rank & 12 & 7121.58 & 7157.13 & 22.71 & -52.00 & 43.90 \\
+34 & unrank & 12 & 3320.85 & 3344.97 & -12.94 & -126.17 & 4.79 \\
+66 & rank & 12 & 13770.02 & 13409.91 & 229.15 & 1.17 & 393.51 \\
+66 & unrank & 12 & 6333.11 & 6336.52 & -7.28 & -60.69 & 50.44 \\
+\bottomrule\end{tabular}\par\medskip
+\begin{minipage}{.97\linewidth}\footnotesize G and U are medians. Paired is the median within-trial difference G minus U. Low and High are descriptive paired bootstrap endpoints. Values are rounded to two decimal places. NA means no interval was computed.\end{minipage}
+\end{table}

@@ -1,0 +1,47 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=20mm]{geometry}
+\usepackage{graphicx,booktabs,amsmath}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\begin{document}
+\title{Active width in ordered energy shells}\author{FULL STUDY   /   REVIEW DRAFT}\date{\small FULL\_20261221\_050708\_ef04f5}\maketitle
+\section*{Finite decision}
+No discrepancies were found in the specified finite checks of the ordered-graph predictions. The search covered 830 size cells. The T = 2 overlap has 0 differences across 14 paired cells. Product flags = 0. Position flags = 0. The run has 12 previously studied lengths and 3 additional lengths in the extension search.
+\section*{Question and measurement}
+At cost T = 2 the zero support and all singletons are mandatory. Pairs of non-unit positions form the selected edges. At every internal cut we count distinct nonempty suffix languages. W is their peak count and S their sum. G selects whole groups indexed by the last non-unit position and amplitude. U allows any size-m selection. Inclusion guarantees a nonnegative optimum gap whenever G exists.
+\section*{Coverage}
+At lengths 3 through 17, the search tested 27,131,992 attachments, retaining 1,730 graphs in total. A separate traversal covered 2,131,016 graphs through n = 7. Ordered quadruple constraints were compared through n = 8. Of 64 four-vertex masks, 19 met the peak bound.
+\section*{Size and order}
+Among 32 positive-shell power-of-two cells, 6 had G above U and 26 tied. In 25,176 reading orders across 60 grouped graphs through n = 6, 0 orders improved on the natural peak and 15736 worsened it. Counts include each natural order.
+\section*{Evidence boundary}
+For sizes beyond the full traversal, U uses vertex deletion, the width-one exclusion and the grouped upper bound. An empty coefficient is informative only under these arguments. Review the derivation in 04\_PROOFS. Finite agreement cannot prove an infinite statement or priority. Discrepancies are retained in 12\_COUNTEREXAMPLES.
+\section*{Composition control}
+At T = 7, 10 of 34 composition strata admitted both families. Of these, 4 had a strict gap and 6 tied. The comparison includes every eligible stratum. The remaining 24 had no grouped choice. Boundary witnesses are supplied for direct replay.
+\section*{Position and prior work}
+Of 31 exact energy pairs, 25 selected pairs had the same pooled counts and 8 had identical coordinate counts. At (4,6), 1 of 12 grouped choices matched the transcribed labels of Gultekin (2020), Fig. 7.3. Of the matches, 1 equaled the chosen G boundary. This is a prior-art control.
+\section*{Fixed constructions}
+The product comparison used n = 10, 18, 34, 66. The witnesses shared pooled counts at every tested length. Position counts differed at 4 lengths. Dense-table bytes equal 12 + 4n + 32(1 + S), so their difference measures S in this format. These examples make no claim about minimum storage.
+\section*{Timing and replay}
+Of 8 timing comparisons, 4 had a positive median G minus U. Results describe this implementation and host. The V8 extension label denotes a replay with 6 exact pairs and 1 strict gaps. Capped searches are excluded. See the separate replay report for legacy measures.
+\section*{Interpretation}
+The product family has vanishing rate as length increases. No channel, hardware, or competing implementation advantage follows. The proof notes and comparison sources need human review. International priority and external expert approval are unverified. Negative and incomplete outcomes remain in 13\_NEGATIVE\_RESULTS.
+\section*{Model and traceability}
+\[R_j(u)=\{v:uv\in C\},\quad W_j=|\{R_j(u):R_j(u)\ne\emptyset\}|,\quad W=\max_{1\le j<n}W_j,\quad S=\sum_{j=1}^{n-1} W_j.\]
+The proof supplement in directory 04 gives the counting argument. Directory 05 documents prior-art boundaries. The code and run protocol are in directory 15. For the historical control see Y. C. G\"ultekin, TU Eindhoven doctoral thesis (2020), Fig. 7.3, lower diagram. Independent review and source verification remain pending.
+\begin{figure}[p]\centering\includegraphics[width=.97\linewidth,height=.65\textheight,keepaspectratio]{figures/F01.pdf}
+\caption{Counting ordered graphs. The left panel compares counts over all edge sizes. The right panel retains zero coefficients. A cross at the tip of a bar indicates agreement.}\end{figure}
+\begin{figure}[p]\centering\includegraphics[width=.97\linewidth,height=.65\textheight,keepaspectratio]{figures/F02.pdf}
+\caption{All ordered four-vertex patterns. Cells show peak active width. Each bit indicates the presence of the corresponding edge. Panel bits specify edges 12 and 34, row bits 13 and 14, and column bits 23 and 24. Teal cells satisfy the width bound.}\end{figure}
+\begin{figure}[p]\centering\includegraphics[width=.97\linewidth,height=.65\textheight,keepaspectratio]{figures/F03.pdf}
+\caption{Matching pooled amplitude counts at T = 7. Each row compares the same pooled counts. The pair (a, b) counts words with a seven and words with four threes. A dot inside a square means a tie. Strata without grouped codes are listed separately.}\end{figure}
+\begin{figure}[p]\centering\includegraphics[width=.97\linewidth,height=.65\textheight,keepaspectratio]{figures/F04.pdf}
+\caption{Fixed witness profiles and storage. The grouped graph and consecutive bipartite graph have equal size and pooled amplitude counts. Storage follows the state sum in the specified format. These are fixed witnesses.}\end{figure}
+\begin{figure}[p]\centering\includegraphics[width=.97\linewidth,height=.65\textheight,keepaspectratio]{figures/F05.pdf}
+\caption{Rank and unrank timings. Positive differences mean less time for U. Markers show within-trial differences after warm-up. Vertical offsets separate trial indices. Segments show descriptive paired bootstrap intervals on this machine.}\end{figure}
+\clearpage\input{tables/T01.tex}
+\clearpage\input{tables/T02_01.tex}
+\clearpage\input{tables/T02_02.tex}
+\clearpage\input{tables/T03.tex}
+\clearpage\input{tables/T04.tex}
+\clearpage\input{tables/T05.tex}
+\clearpage\input{tables/T06.tex}
+\end{document}

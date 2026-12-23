@@ -1,0 +1,936 @@
+{
+  "version": "9.1",
+  "seed": 12027,
+  "cases": [
+    {
+      "n": 3,
+      "k": 3,
+      "T": 3,
+      "B": 7,
+      "D": 4,
+      "m": 1,
+      "groups": 4,
+      "U": 4,
+      "cohort": "replication",
+      "G": 4
+    },
+    {
+      "n": 3,
+      "k": 4,
+      "T": 4,
+      "B": 11,
+      "D": 6,
+      "m": 5,
+      "groups": 4,
+      "U": 6,
+      "cohort": "replication",
+      "G": 2
+    },
+    {
+      "n": 3,
+      "k": 5,
+      "T": 7,
+      "B": 26,
+      "D": 9,
+      "m": 6,
+      "groups": 5,
+      "U": 84,
+      "cohort": "replication",
+      "G": 5
+    },
+    {
+      "n": 4,
+      "k": 3,
+      "T": 2,
+      "B": 5,
+      "D": 6,
+      "m": 3,
+      "groups": 3,
+      "U": 20,
+      "cohort": "replication",
+      "G": 2
+    },
+    {
+      "n": 4,
+      "k": 4,
+      "T": 3,
+      "B": 11,
+      "D": 8,
+      "m": 5,
+      "groups": 6,
+      "U": 56,
+      "cohort": "replication",
+      "G": 11
+    },
+    {
+      "n": 4,
+      "k": 6,
+      "T": 7,
+      "B": 58,
+      "D": 24,
+      "m": 6,
+      "groups": 8,
+      "U": 134596,
+      "cohort": "control",
+      "G": 12
+    },
+    {
+      "n": 4,
+      "k": 7,
+      "T": 10,
+      "B": 120,
+      "D": 28,
+      "m": 8,
+      "groups": 6,
+      "U": 3108105,
+      "cohort": "replication",
+      "G": 3
+    },
+    {
+      "n": 5,
+      "k": 3,
+      "T": 2,
+      "B": 6,
+      "D": 10,
+      "m": 2,
+      "groups": 4,
+      "U": 45,
+      "cohort": "replication",
+      "G": 1
+    },
+    {
+      "n": 5,
+      "k": 5,
+      "T": 4,
+      "B": 31,
+      "D": 25,
+      "m": 1,
+      "groups": 8,
+      "U": 25,
+      "cohort": "replication",
+      "G": 2
+    },
+    {
+      "n": 5,
+      "k": 6,
+      "T": 5,
+      "B": 56,
+      "D": 31,
+      "m": 8,
+      "groups": 6,
+      "U": 7888725,
+      "cohort": "replication",
+      "G": 2
+    },
+    {
+      "n": 5,
+      "k": 7,
+      "T": 7,
+      "B": 122,
+      "D": 55,
+      "m": 6,
+      "groups": 11,
+      "U": 28989675,
+      "cohort": "extension",
+      "G": 15
+    },
+    {
+      "n": 5,
+      "k": 9,
+      "T": 12,
+      "B": 452,
+      "D": 65,
+      "m": 60,
+      "groups": 8,
+      "U": 8259888,
+      "cohort": "replication",
+      "G": 1
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "T": 2,
+      "B": 7,
+      "D": 15,
+      "m": 1,
+      "groups": 5,
+      "U": 15,
+      "cohort": "replication",
+      "G": 1
+    },
+    {
+      "n": 6,
+      "k": 4,
+      "T": 2,
+      "B": 7,
+      "D": 15,
+      "m": 9,
+      "groups": 5,
+      "U": 5005,
+      "cohort": "replication",
+      "G": 3
+    },
+    {
+      "n": 6,
+      "k": 5,
+      "T": 3,
+      "B": 22,
+      "D": 26,
+      "m": 10,
+      "groups": 10,
+      "U": 5311735,
+      "cohort": "replication",
+      "G": 44
+    },
+    {
+      "n": 6,
+      "k": 9,
+      "T": 8,
+      "B": 361,
+      "D": 156,
+      "m": 151,
+      "groups": 11,
+      "U": 721656936,
+      "cohort": "stress",
+      "G": 2
+    },
+    {
+      "n": 7,
+      "k": 4,
+      "T": 2,
+      "B": 8,
+      "D": 21,
+      "m": 8,
+      "groups": 6,
+      "U": 203490,
+      "cohort": "replication",
+      "G": 4
+    },
+    {
+      "n": 7,
+      "k": 5,
+      "T": 3,
+      "B": 29,
+      "D": 42,
+      "m": 3,
+      "groups": 12,
+      "U": 11480,
+      "cohort": "replication",
+      "G": 57
+    },
+    {
+      "n": 7,
+      "k": 6,
+      "T": 3,
+      "B": 29,
+      "D": 42,
+      "m": 35,
+      "groups": 12,
+      "U": 26978328,
+      "cohort": "extension",
+      "G": 86
+    },
+    {
+      "n": 8,
+      "k": 4,
+      "T": 2,
+      "B": 9,
+      "D": 28,
+      "m": 7,
+      "groups": 7,
+      "U": 1184040,
+      "cohort": "replication",
+      "G": 5
+    },
+    {
+      "n": 8,
+      "k": 5,
+      "T": 2,
+      "B": 9,
+      "D": 28,
+      "m": 23,
+      "groups": 7,
+      "U": 98280,
+      "cohort": "replication",
+      "G": 3
+    },
+    {
+      "n": 9,
+      "k": 4,
+      "T": 2,
+      "B": 10,
+      "D": 36,
+      "m": 6,
+      "groups": 8,
+      "U": 1947792,
+      "cohort": "replication",
+      "G": 4
+    },
+    {
+      "n": 10,
+      "k": 4,
+      "T": 2,
+      "B": 11,
+      "D": 45,
+      "m": 5,
+      "groups": 9,
+      "U": 1221759,
+      "cohort": "replication",
+      "G": 3
+    },
+    {
+      "n": 11,
+      "k": 4,
+      "T": 2,
+      "B": 12,
+      "D": 55,
+      "m": 4,
+      "groups": 10,
+      "U": 341055,
+      "cohort": "replication",
+      "G": 2
+    },
+    {
+      "n": 11,
+      "k": 6,
+      "T": 2,
+      "B": 12,
+      "D": 55,
+      "m": 52,
+      "groups": 10,
+      "U": 26235,
+      "cohort": "replication",
+      "G": 2
+    },
+    {
+      "n": 12,
+      "k": 4,
+      "T": 2,
+      "B": 13,
+      "D": 66,
+      "m": 3,
+      "groups": 11,
+      "U": 45760,
+      "cohort": "replication",
+      "G": 2
+    },
+    {
+      "n": 13,
+      "k": 4,
+      "T": 2,
+      "B": 14,
+      "D": 78,
+      "m": 2,
+      "groups": 12,
+      "U": 3003,
+      "cohort": "replication",
+      "G": 1
+    },
+    {
+      "n": 14,
+      "k": 4,
+      "T": 2,
+      "B": 15,
+      "D": 91,
+      "m": 1,
+      "groups": 13,
+      "U": 91,
+      "cohort": "replication",
+      "G": 1
+    },
+    {
+      "n": 22,
+      "k": 8,
+      "T": 3,
+      "B": 254,
+      "D": 1562,
+      "m": 2,
+      "groups": 42,
+      "U": 1219141,
+      "cohort": "extension",
+      "G": 253
+    },
+    {
+      "n": 27,
+      "k": 5,
+      "T": 2,
+      "B": 28,
+      "D": 351,
+      "m": 4,
+      "groups": 26,
+      "U": 621682425,
+      "cohort": "stress",
+      "G": 2
+    },
+    {
+      "n": 28,
+      "k": 5,
+      "T": 2,
+      "B": 29,
+      "D": 378,
+      "m": 3,
+      "groups": 27,
+      "U": 8930376,
+      "cohort": "extension",
+      "G": 2
+    },
+    {
+      "n": 29,
+      "k": 5,
+      "T": 2,
+      "B": 30,
+      "D": 406,
+      "m": 2,
+      "groups": 28,
+      "U": 82215,
+      "cohort": "extension",
+      "G": 1
+    },
+    {
+      "n": 30,
+      "k": 5,
+      "T": 2,
+      "B": 31,
+      "D": 435,
+      "m": 1,
+      "groups": 29,
+      "U": 435,
+      "cohort": "extension",
+      "G": 1
+    }
+  ],
+  "smoke": [
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      7,
+      4
+    ]
+  ],
+  "chunk": 180000,
+  "stress_limit": 50000,
+  "verify_nodes": 180000,
+  "legacy_steps": 4000000,
+  "replicates": 9,
+  "warmups": 2,
+  "bootstrap": 3000,
+  "eta": [
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      3,
+      2,
+      2
+    ],
+    [
+      4,
+      2,
+      2
+    ],
+    [
+      5,
+      2,
+      2
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      3,
+      3,
+      2
+    ],
+    [
+      4,
+      3,
+      2
+    ],
+    [
+      5,
+      3,
+      2
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      3,
+      4,
+      2
+    ],
+    [
+      4,
+      4,
+      2
+    ],
+    [
+      5,
+      4,
+      2
+    ],
+    [
+      4,
+      2,
+      3
+    ],
+    [
+      5,
+      2,
+      3
+    ],
+    [
+      6,
+      2,
+      3
+    ],
+    [
+      7,
+      2,
+      3
+    ],
+    [
+      8,
+      2,
+      3
+    ],
+    [
+      9,
+      2,
+      3
+    ],
+    [
+      4,
+      3,
+      3
+    ],
+    [
+      5,
+      3,
+      3
+    ],
+    [
+      6,
+      3,
+      3
+    ],
+    [
+      7,
+      3,
+      3
+    ],
+    [
+      8,
+      3,
+      3
+    ],
+    [
+      9,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      3
+    ],
+    [
+      5,
+      4,
+      3
+    ],
+    [
+      6,
+      4,
+      3
+    ],
+    [
+      7,
+      4,
+      3
+    ],
+    [
+      8,
+      4,
+      3
+    ],
+    [
+      9,
+      4,
+      3
+    ],
+    [
+      6,
+      2,
+      4
+    ],
+    [
+      7,
+      2,
+      4
+    ],
+    [
+      8,
+      2,
+      4
+    ],
+    [
+      9,
+      2,
+      4
+    ],
+    [
+      10,
+      2,
+      4
+    ],
+    [
+      11,
+      2,
+      4
+    ],
+    [
+      12,
+      2,
+      4
+    ],
+    [
+      13,
+      2,
+      4
+    ],
+    [
+      6,
+      3,
+      4
+    ],
+    [
+      7,
+      3,
+      4
+    ],
+    [
+      8,
+      3,
+      4
+    ],
+    [
+      9,
+      3,
+      4
+    ],
+    [
+      10,
+      3,
+      4
+    ],
+    [
+      11,
+      3,
+      4
+    ],
+    [
+      12,
+      3,
+      4
+    ],
+    [
+      13,
+      3,
+      4
+    ],
+    [
+      6,
+      4,
+      4
+    ],
+    [
+      7,
+      4,
+      4
+    ],
+    [
+      8,
+      4,
+      4
+    ],
+    [
+      9,
+      4,
+      4
+    ],
+    [
+      10,
+      4,
+      4
+    ],
+    [
+      11,
+      4,
+      4
+    ],
+    [
+      12,
+      4,
+      4
+    ],
+    [
+      13,
+      4,
+      4
+    ],
+    [
+      8,
+      2,
+      5
+    ],
+    [
+      9,
+      2,
+      5
+    ],
+    [
+      10,
+      2,
+      5
+    ],
+    [
+      11,
+      2,
+      5
+    ],
+    [
+      12,
+      2,
+      5
+    ],
+    [
+      13,
+      2,
+      5
+    ],
+    [
+      8,
+      3,
+      5
+    ],
+    [
+      9,
+      3,
+      5
+    ],
+    [
+      10,
+      3,
+      5
+    ],
+    [
+      11,
+      3,
+      5
+    ],
+    [
+      12,
+      3,
+      5
+    ],
+    [
+      13,
+      3,
+      5
+    ],
+    [
+      8,
+      4,
+      5
+    ],
+    [
+      9,
+      4,
+      5
+    ],
+    [
+      10,
+      4,
+      5
+    ],
+    [
+      11,
+      4,
+      5
+    ],
+    [
+      12,
+      4,
+      5
+    ],
+    [
+      13,
+      4,
+      5
+    ]
+  ],
+  "eta_extra": [
+    [
+      6,
+      5,
+      3
+    ],
+    [
+      10,
+      2,
+      3
+    ],
+    [
+      11,
+      2,
+      3
+    ],
+    [
+      10,
+      5,
+      4
+    ]
+  ],
+  "brute_limit": 18000,
+  "historical_dp": [
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      3,
+      2,
+      2
+    ],
+    [
+      4,
+      2,
+      2
+    ],
+    [
+      5,
+      2,
+      2
+    ],
+    [
+      4,
+      2,
+      3
+    ],
+    [
+      5,
+      2,
+      3
+    ],
+    [
+      6,
+      2,
+      3
+    ],
+    [
+      7,
+      2,
+      3
+    ],
+    [
+      8,
+      2,
+      3
+    ],
+    [
+      4,
+      3,
+      3
+    ],
+    [
+      6,
+      2,
+      4
+    ],
+    [
+      6,
+      2,
+      2
+    ],
+    [
+      7,
+      2,
+      2
+    ],
+    [
+      5,
+      3,
+      3
+    ],
+    [
+      9,
+      2,
+      3
+    ]
+  ],
+  "order": "natural fixed",
+  "objective": "W,S,arcs,selected word indices",
+  "exposure": "All 33 energy cases are prior exposures. Their cohort names belong to the V8 replay. Only n=15..17 extend the supplied deletion run.",
+  "decision": "Secondary V8 replication only. Any exact extension G>U establishes existence. All eligible complete without a gap means none on this grid. Otherwise inconclusive.",
+  "limits": "Single CPU worker. Stress: first 50000 combinations. No replacement. Each external timing call at most 3600 s.",
+  "statistics": "Fixed grid, exact rational counts, descriptive paired medians. Paired bootstrap by trial, conditional on this host. No hypothesis tests on timings.",
+  "historical_input_hash": "dfb8b8f1e2840560c7fc2286cad989e801281a208715085592abcd8f3815820b",
+  "graph": {
+    "full": [
+      17,
+      7,
+      8,
+      6
+    ],
+    "smoke": [
+      6,
+      5,
+      5,
+      4
+    ],
+    "axes": [
+      "extension max",
+      "cube max",
+      "local max",
+      "order max"
+    ],
+    "products": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "paired": 12,
+    "warmups": 2,
+    "conditioned": [
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ]
+    ]
+  },
+  "primary": "Zero mismatches for the finite ordered graph checks A-D. A mismatch challenges its named claim. SMOKE never decides.",
+  "secondary": "Condition on pooled amplitude counts at T=7. Use all strata. Report position differences. Product examples and timings are descriptive only."
+}

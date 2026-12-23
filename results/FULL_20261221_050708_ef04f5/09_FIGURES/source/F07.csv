@@ -1,0 +1,6 @@
+order,stage
+1,Freeze inputs
+2,Enumerate
+3,Check bounds
+4,Replay data
+5,Render

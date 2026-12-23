@@ -2,7 +2,6 @@
 .venv/
 wheels/
 work/
-results/
 exports/
 __pycache__/
 *.pyc

@@ -1,0 +1,463 @@
+{
+ "version": "7.1",
+ "primary": "energy_selection",
+ "methods": [
+  "T3",
+  "INT60",
+  "INT120x4",
+  "AD12",
+  "REL120",
+  "FIX120",
+  "DEEP90"
+ ],
+ "full_n": [
+  86,
+  94,
+  110,
+  122,
+  134,
+  148,
+  158,
+  170
+ ],
+ "smoke_n": [
+  32
+ ],
+ "prior_n": [
+  32,
+  64,
+  68,
+  72,
+  76,
+  80,
+  82,
+  84,
+  88,
+  90,
+  92,
+  96,
+  100,
+  102,
+  104,
+  108,
+  112,
+  116,
+  120,
+  124,
+  126,
+  128,
+  132,
+  136,
+  140,
+  144,
+  152,
+  156,
+  162
+ ],
+ "widths": [
+  64,
+  128,
+  192,
+  256,
+  384,
+  512
+ ],
+ "smoke_widths": [
+  4,
+  8,
+  16,
+  32,
+  48,
+  64
+ ],
+ "full_repeats": 9,
+ "smoke_repeats": 1,
+ "warmup": 2,
+ "extra_points": 12,
+ "quality_min": "1/2",
+ "speed_min": 2,
+ "timeout_seconds": 3600,
+ "seed": 12027,
+ "bootstrap": 10000,
+ "step_limit": 4000000,
+ "regression_dp": [
+  [
+   2,
+   2,
+   2
+  ],
+  [
+   3,
+   2,
+   2
+  ],
+  [
+   4,
+   2,
+   2
+  ],
+  [
+   5,
+   2,
+   2
+  ],
+  [
+   4,
+   2,
+   3
+  ],
+  [
+   5,
+   2,
+   3
+  ],
+  [
+   6,
+   2,
+   3
+  ],
+  [
+   7,
+   2,
+   3
+  ],
+  [
+   8,
+   2,
+   3
+  ],
+  [
+   4,
+   3,
+   3
+  ],
+  [
+   6,
+   2,
+   4
+  ]
+ ],
+ "new_dp": [
+  [
+   6,
+   2,
+   2
+  ],
+  [
+   7,
+   2,
+   2
+  ],
+  [
+   5,
+   3,
+   3
+  ],
+  [
+   9,
+   2,
+   3
+  ]
+ ],
+ "v5_hash": "1d4f4cee902a983d07b39c5f71b6875d3acf823fe6a3564cf9957fe290d283f1",
+ "enum": [
+  [
+   4,
+   3,
+   3,
+   3
+  ],
+  [
+   6,
+   2,
+   3,
+   3
+  ],
+  [
+   7,
+   2,
+   3,
+   2
+  ],
+  [
+   7,
+   2,
+   3,
+   3
+  ],
+  [
+   6,
+   2,
+   4,
+   3
+  ]
+ ],
+ "D": [
+  [
+   2,
+   4
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   5,
+   2
+  ]
+ ],
+ "comparison_widths": [
+  64,
+  128,
+  160,
+  176,
+  192,
+  208,
+  224,
+  256,
+  384,
+  512
+ ],
+ "z": [
+  "none",
+  "4"
+ ],
+ "time_budget_ns": 1000000000,
+ "time_repeats": 9,
+ "old_n": [
+  80,
+  96,
+  112
+ ],
+ "pilot_n": [
+  80,
+  96,
+  112,
+  124,
+  140,
+  156
+ ],
+ "k_rule": "2*n and 2*n+n//32",
+ "cuts": "3*n//8,n//2",
+ "grid": "a=1..18, b=-2..2",
+ "regression_width": [
+  [
+   80,
+   160,
+   335,
+   582
+  ],
+  [
+   80,
+   162,
+   364,
+   556
+  ],
+  [
+   96,
+   192,
+   436,
+   806
+  ],
+  [
+   96,
+   195,
+   459,
+   869
+  ],
+  [
+   112,
+   224,
+   555,
+   1041
+  ],
+  [
+   112,
+   227,
+   689,
+   1111
+  ]
+ ],
+ "preallocation_limit": 2400000,
+ "raw_state_limit": 2000000,
+ "control": [
+  4,
+  6
+ ],
+ "primary_count": 24,
+ "alphabet": [
+  1,
+  3,
+  5,
+  7
+ ],
+ "costs": [
+  0,
+  1,
+  3,
+  6
+ ],
+ "minimum_T": 2,
+ "max_groups": 20,
+ "n_range": [
+  3,
+  14
+ ],
+ "combination_cap": 10000000,
+ "chunk": 125000,
+ "tie_break": [
+  "max_width",
+  "sum_internal_widths",
+  "arcs",
+  "lex_code"
+ ],
+ "outcome": "Delta=min_W_G-min_W_U, complete iff 24/24 exact, positive if at least one >0",
+ "secondary_status": "reported_negative_from_v6_1",
+ "rect_grid": [
+  [
+   4,
+   2,
+   2
+  ],
+  [
+   5,
+   2,
+   2
+  ],
+  [
+   6,
+   2,
+   2
+  ],
+  [
+   4,
+   3,
+   2
+  ],
+  [
+   5,
+   3,
+   2
+  ],
+  [
+   5,
+   2,
+   3
+  ],
+  [
+   6,
+   2,
+   3
+  ],
+  [
+   7,
+   2,
+   3
+  ],
+  [
+   6,
+   2,
+   4
+  ]
+ ],
+ "rect_sample_cap": 200,
+ "negative_grid": [
+  [
+   4,
+   2,
+   2
+  ],
+  [
+   5,
+   2,
+   2
+  ],
+  [
+   6,
+   2,
+   2
+  ],
+  [
+   7,
+   2,
+   2
+  ],
+  [
+   4,
+   3,
+   2
+  ],
+  [
+   5,
+   3,
+   2
+  ],
+  [
+   5,
+   2,
+   3
+  ],
+  [
+   6,
+   2,
+   3
+  ],
+  [
+   7,
+   2,
+   3
+  ],
+  [
+   8,
+   2,
+   3
+  ],
+  [
+   5,
+   3,
+   3
+  ],
+  [
+   6,
+   2,
+   4
+  ],
+  [
+   7,
+   2,
+   4
+  ]
+ ],
+ "threshold": {
+  "r": [
+   2,
+   3,
+   4
+  ],
+  "p": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "n_upper": 13,
+  "per_m_cap": 60000,
+  "per_family_cap": 200000,
+  "witness_word_cap": 13000
+ },
+ "proof_status": "DRAFT",
+ "external": "PENDING_EXTERNAL",
+ "power_of_two": true,
+ "second_machine_scope": "timings_and_controls",
+ "limits": "3600s per timing process or active search pass per energy case. Resume completed blocks only. No p-value.",
+ "cutoff": "Non-random grid. No case replacement. Incomplete if any primary optimum missing.",
+ "energy_grid": "3..14, k=1..2n-1, T>=2, 0<m<D, group_count<=20, C(D,m)<=10^7 except control (4,6)",
+ "equal_time": "For each paired trial take min(last REL stamp, last FIX stamp), inclusive. Acquisition incl. selection. Integrate offline. NA if fewer than 90 positive points.",
+ "equal_points": "Use the lesser achieved positive count of the pair, in evaluation order.",
+ "witness": "Independent complete G and closed-prefix lower bound for every primary optimum, else INCOMPLETE.",
+ "rect_sampling": "Uniform without replacement on lexicographic combination indices using Random(seed), in rect_grid order, then increasing m. Save every ID."
+}

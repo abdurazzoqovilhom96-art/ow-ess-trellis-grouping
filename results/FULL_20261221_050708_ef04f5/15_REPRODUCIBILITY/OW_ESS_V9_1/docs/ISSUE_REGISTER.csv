@@ -1,0 +1,13 @@
+id,scope,status,action
+01,Native Windows,UNTESTED_HERE,Run 01 and 11 then 07 on the actual PC
+02,Finite graph grid,RESEARCHER_RUN,Run 02 once and retain exact ID
+03,Stress,BOUNDED,Do not label visited minima as globally optimal
+04,Proof review,PENDING,Obtain an independent proof check before asserting a theorem
+05,Priority,UNVERIFIED,Compare the closest full texts and resolve open equivalences
+06,Band-ESS and QESS,UNAVAILABLE,No original executable comparison or superiority claim
+07,Performance,ONE_HOST_PER_RUN,Repeat on separate hardware and use compare
+08,Manuscript,REVIEW_REQUIRED,Check visual assets official layout authorship and references
+09,Technical validation,SCOPED,Replay key metrics and inspect unmatched solver certificates
+10,Publication dependencies,REQUIRED,Restore matching dependencies and resume if setup fails
+11,Program interruption,RECOVERABLE,Keep seals logs and work and run 03
+12,Negative scientific result,ALLOWED,Report the frozen decision without substitution

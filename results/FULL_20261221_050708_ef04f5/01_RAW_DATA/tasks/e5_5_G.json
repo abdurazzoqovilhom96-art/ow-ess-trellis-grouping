@@ -1,0 +1,1 @@
+{"body":{"count":2,"delta_sw":0,"exact":true,"hist":[[4,2]],"ids":[20],"intersection":2,"joint":[[4,14,2]],"profile":[3,4,4,3],"s_min":14,"score":[4,14,32],"ties_s":2,"ties_w":2,"total":2,"w_at_s_max":4,"w_at_s_min":4},"seconds":0.00011980000999756157,"sha256":"9dde6996751d6fc444e682e3bcbaafcd06bf680ac5755156028fdfeac25fbf77","task":"e5_5_G"}

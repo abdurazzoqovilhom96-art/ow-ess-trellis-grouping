@@ -1,0 +1,14 @@
+{
+ "Q": [
+  0.4795020284397233,
+  0.5570887734496021
+ ],
+ "S": [
+  1.3370019915844549,
+  2.259256581174654
+ ],
+ "method": "length block resampling, nearest ranks 0.025/0.975, descriptive only",
+ "replicates": 10000,
+ "seed": 12027,
+ "valid_Q": 10000
+}

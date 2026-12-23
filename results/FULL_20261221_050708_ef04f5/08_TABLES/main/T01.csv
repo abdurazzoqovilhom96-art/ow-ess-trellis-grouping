@@ -1,0 +1,5 @@
+Cohort,Planned,Paired,Gap,Tie,Smaller,Shift
+control,1,1,1,0,0,1
+replication,24,24,3,21,6,17
+extension,6,6,1,5,1,5
+stress,2,0,0,0,0,0

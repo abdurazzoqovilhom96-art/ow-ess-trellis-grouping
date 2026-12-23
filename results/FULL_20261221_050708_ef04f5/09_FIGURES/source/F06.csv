@@ -1,0 +1,73 @@
+panel,group,metric,value
+coverage,fixed 0,wins,39
+coverage,fixed 0,losses,106
+coverage,fixed 0,ties,0
+coverage,fixed 0,bct_only,15
+coverage,fixed 0,f1_only,0
+coverage,fixed 0,neither,0
+coverage,legacy36 0,wins,32
+coverage,legacy36 0,losses,106
+coverage,legacy36 0,ties,0
+coverage,legacy36 0,bct_only,10
+coverage,legacy36 0,f1_only,0
+coverage,legacy36 0,neither,12
+coverage,timed 1,wins,62
+coverage,timed 1,losses,83
+coverage,timed 1,ties,0
+coverage,timed 1,bct_only,15
+coverage,timed 1,f1_only,0
+coverage,timed 1,neither,0
+coverage,timed 2,wins,62
+coverage,timed 2,losses,83
+coverage,timed 2,ties,0
+coverage,timed 2,bct_only,15
+coverage,timed 2,f1_only,0
+coverage,timed 2,neither,0
+coverage,timed 3,wins,62
+coverage,timed 3,losses,83
+coverage,timed 3,ties,0
+coverage,timed 3,bct_only,15
+coverage,timed 3,f1_only,0
+coverage,timed 3,neither,0
+coverage,timed 4,wins,62
+coverage,timed 4,losses,83
+coverage,timed 4,ties,0
+coverage,timed 4,bct_only,15
+coverage,timed 4,f1_only,0
+coverage,timed 4,neither,0
+coverage,timed 5,wins,62
+coverage,timed 5,losses,83
+coverage,timed 5,ties,0
+coverage,timed 5,bct_only,15
+coverage,timed 5,f1_only,0
+coverage,timed 5,neither,0
+coverage,timed 6,wins,62
+coverage,timed 6,losses,83
+coverage,timed 6,ties,0
+coverage,timed 6,bct_only,15
+coverage,timed 6,f1_only,0
+coverage,timed 6,neither,0
+coverage,timed 7,wins,62
+coverage,timed 7,losses,83
+coverage,timed 7,ties,0
+coverage,timed 7,bct_only,15
+coverage,timed 7,f1_only,0
+coverage,timed 7,neither,0
+coverage,timed 8,wins,62
+coverage,timed 8,losses,83
+coverage,timed 8,ties,0
+coverage,timed 8,bct_only,15
+coverage,timed 8,f1_only,0
+coverage,timed 8,neither,0
+coverage,timed 9,wins,62
+coverage,timed 9,losses,83
+coverage,timed 9,ties,0
+coverage,timed 9,bct_only,15
+coverage,timed 9,f1_only,0
+coverage,timed 9,neither,0
+speed,INT60,S,17068718124369/3310472699024
+speed,INT120x4,S,62255662509521/132072716905024
+speed,AD12,S,6579699151307/1475095635145
+speed,REL120,S,91291144393269/48515346577070
+speed,FIX120,S,16646168993803/9439288642485
+speed,DEEP90,S,68131479587127/26354303506976

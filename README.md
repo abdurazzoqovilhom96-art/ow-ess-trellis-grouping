@@ -17,6 +17,7 @@ deterministic trellis states than free selection.
 | `run.py` | Entry point (`start`, `resume`, `verify`, `test`, ...) |
 | `src/` | Implementation and reference code |
 | `tests/` | Offline unit tests (36 tests) |
+| `results/FULL_20261221_050708_ef04f5/` | Sealed result tree as individual files (paper tables and figures, raw data, proofs, audit, checksums) |
 | `data/` | Archived raw tables (`data/v9`) and validation summary |
 | `scripts/` | Independent re-check of the manuscript numbers |
 | `protocol/` | Frozen design and protocol |

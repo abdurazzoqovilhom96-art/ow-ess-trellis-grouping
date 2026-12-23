@@ -1,0 +1,106 @@
+scope,case,metric,outcome
+dyadic,n=4 k=3,no positive gap,0
+dyadic,n=5 k=3,no positive gap,0
+dyadic,n=5 k=4,no positive gap,0
+dyadic,n=6 k=3,no positive gap,0
+dyadic,n=6 k=4,no positive gap,0
+dyadic,n=8 k=4,no positive gap,0
+dyadic,n=8 k=5,no positive gap,0
+dyadic,n=9 k=4,no positive gap,0
+dyadic,n=9 k=5,no positive gap,0
+dyadic,n=10 k=4,no positive gap,0
+dyadic,n=11 k=4,no positive gap,0
+dyadic,n=11 k=5,no positive gap,0
+dyadic,n=11 k=6,no positive gap,0
+dyadic,n=12 k=4,no positive gap,0
+dyadic,n=12 k=6,no positive gap,0
+dyadic,n=13 k=4,no positive gap,0
+dyadic,n=13 k=5,no positive gap,0
+dyadic,n=13 k=6,no positive gap,0
+dyadic,n=14 k=4,no positive gap,0
+dyadic,n=14 k=5,no positive gap,0
+dyadic,n=15 k=5,no positive gap,0
+dyadic,n=16 k=5,no positive gap,0
+dyadic,n=16 k=7,no positive gap,0
+dyadic,n=17 k=5,no positive gap,0
+dyadic,n=17 k=6,no positive gap,0
+dyadic,n=17 k=7,no positive gap,0
+T7,n=4 a=1 b=0,no grouped code,unpaired
+T7,n=4 a=2 b=0,no grouped code,unpaired
+T7,n=4 a=3 b=0,no positive gap,0
+T7,n=4 a=5 b=0,no positive gap,0
+T7,n=4 a=6 b=0,no positive gap,0
+T7,n=5 a=0 b=0,no positive gap,0
+T7,n=5 a=0 b=1,no grouped code,unpaired
+T7,n=5 a=0 b=2,no grouped code,unpaired
+T7,n=5 a=0 b=3,no grouped code,unpaired
+T7,n=5 a=0 b=4,no grouped code,unpaired
+T7,n=5 a=0 b=5,no grouped code,unpaired
+T7,n=5 a=1 b=0,no grouped code,unpaired
+T7,n=5 a=1 b=1,no grouped code,unpaired
+T7,n=5 a=1 b=2,no grouped code,unpaired
+T7,n=5 a=1 b=3,no grouped code,unpaired
+T7,n=5 a=1 b=4,no grouped code,unpaired
+T7,n=5 a=1 b=5,no grouped code,unpaired
+T7,n=5 a=2 b=0,no grouped code,unpaired
+T7,n=5 a=2 b=1,no grouped code,unpaired
+T7,n=5 a=2 b=2,no grouped code,unpaired
+T7,n=5 a=2 b=3,no grouped code,unpaired
+T7,n=5 a=2 b=4,no grouped code,unpaired
+T7,n=5 a=3 b=0,no positive gap,0
+T7,n=5 a=3 b=1,no grouped code,unpaired
+T7,n=5 a=3 b=2,no grouped code,unpaired
+T7,n=5 a=3 b=3,no grouped code,unpaired
+T7,n=5 a=4 b=0,no positive gap,0
+T7,n=5 a=4 b=1,no grouped code,unpaired
+T7,n=5 a=4 b=2,no grouped code,unpaired
+T7,n=5 a=5 b=1,no grouped code,unpaired
+replay,n=3 k=5,different pooled counts,witnesses
+replay,n=3 k=5,different position counts,witnesses
+replay,n=4 k=6,different pooled counts,witnesses
+replay,n=4 k=6,different position counts,witnesses
+replay,n=4 k=7,different position counts,witnesses
+replay,n=5 k=3,different position counts,witnesses
+replay,n=5 k=5,different position counts,witnesses
+replay,n=5 k=6,different pooled counts,witnesses
+replay,n=5 k=6,different position counts,witnesses
+replay,n=5 k=7,different pooled counts,witnesses
+replay,n=5 k=7,different position counts,witnesses
+replay,n=5 k=9,different pooled counts,witnesses
+replay,n=5 k=9,different position counts,witnesses
+replay,n=6 k=3,different position counts,witnesses
+replay,n=6 k=4,different position counts,witnesses
+replay,n=6 k=9,limited comparison,PARTIAL
+replay,n=6 k=9,different pooled counts,witnesses
+replay,n=6 k=9,different position counts,witnesses
+replay,n=7 k=4,different position counts,witnesses
+replay,n=7 k=5,different position counts,witnesses
+replay,n=8 k=5,different position counts,witnesses
+replay,n=9 k=4,different position counts,witnesses
+replay,n=10 k=4,different position counts,witnesses
+replay,n=11 k=4,different position counts,witnesses
+replay,n=12 k=4,different position counts,witnesses
+replay,n=13 k=4,different position counts,witnesses
+replay,n=14 k=4,different position counts,witnesses
+replay,n=22 k=8,different pooled counts,witnesses
+replay,n=22 k=8,different position counts,witnesses
+replay,n=27 k=5,limited comparison,PARTIAL
+replay,n=27 k=5,different position counts,witnesses
+replay,n=28 k=5,different position counts,witnesses
+replay,n=29 k=5,different position counts,witnesses
+replay,n=30 k=5,different position counts,witnesses
+products,10,maximum positional TV,5/32
+products,18,maximum positional TV,13/64
+products,34,maximum positional TV,29/128
+products,66,maximum positional TV,61/256
+rank,10,interval contains zero,-27425/512 to 10125/128
+unrank,10,no positive median difference,-3625/512
+unrank,10,interval contains zero,-6525/128 to 9375/512
+rank,18,interval contains zero,-1825/64 to 8425/512
+unrank,18,no positive median difference,-1625/256
+unrank,18,interval contains zero,-21075/512 to 8025/512
+rank,34,interval contains zero,-26625/512 to 22475/512
+unrank,34,no positive median difference,-6625/512
+unrank,34,interval contains zero,-8075/64 to 1225/256
+unrank,66,no positive median difference,-3725/512
+unrank,66,interval contains zero,-31075/512 to 25825/512
