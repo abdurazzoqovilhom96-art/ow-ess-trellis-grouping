@@ -1,0 +1,13 @@
+id,work,year,locator,comparison,access,url
+R01,Gultekin and Willems,2019,Fig. 1,Surface branch removal and path count,section,https://ris.utwente.nl/ws/portalfiles/portal/462089266/proceedings_SITB2019.pdf#page=41
+R02,Gultekin thesis,2020,Sec. 7.2.3 Eq. 7.9,Minimum path count above target,section,https://pure.tue.nl/ws/portalfiles/portal/164546681/20201216_Gultekin.pdf#page=142
+R03,Oliveira et al.,1996,Theorem 6.1,Minimum BDD size under completion,section,https://sld.cs.columbia.edu/pubs/oliveira_vlsi97.pdf
+R04,Sasao and Matsuura,2005,Example 3.3,Width reduction of Boolean diagrams,section,https://websrv.cecs.uci.edu/~papers/dac05/papers/2005/dac05/pdffiles/p373.pdf
+R05,Lafferty and Vardy,1999,abstract,Binary fixed-code representation,text excerpt,https://doi.org/10.1109/12.795225
+R06,Shankar et al.,2003,Sec. 3,Rectangular languages and automata,section,https://doi.org/10.1016/S0304-3975(02)00083-X
+R07,Kschischang,1996,abstract,Maximal fixed-cost codes,abstract only,https://doi.org/10.1109/18.556678
+R08,Matsumoto and Fujiwara,1999,Sec. 2,Rectangular codes and sectionalization,section,https://citeseerx.ist.psu.edu/document?doi=1871a8d0e2e5e649191e219bcf86a7e1a812aa38&repid=rep1&type=pdf
+R09,Sidorenko et al.,1999,abstract,Sufficient rectangularity conditions,abstract only,https://research.lancaster-university.uk/en/publications/on-the-rectangularity-of-nonlinear-block-codes/
+R10,Laroia et al.,1994,abstract,Shaping under expansion constraints,abstract only,https://doi.org/10.1109/18.335969
+R11,Band-ESS,2022,abstract,Energy variation and streaming storage,abstract,https://arxiv.org/abs/2208.07111
+R12,Savov and Runge,2025,abstract,Quantization and storage,abstract only,https://doi.org/10.1109/ISIT63088.2025.11195645

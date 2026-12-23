@@ -1,0 +1,16 @@
+# local environment and heavy artifacts
+.venv/
+wheels/
+work/
+results/
+exports/
+__pycache__/
+*.pyc
+*.zip
+*.log
+.claude/
+# LaTeX build leftovers
+*.aux
+*.out
+*.toc
+*.synctex.gz

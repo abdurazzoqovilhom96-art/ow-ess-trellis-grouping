@@ -1,0 +1,18 @@
+file,sha256,role,version,origin,availability,redistribution,recover
+OW_ESS_V7_1_TAJRIBA.zip,1cb88404c61942634be2e6ee250b7430d9623395a48c6e0e89070f2e3845c188,historical source,7.1,Researcher,external,private review only,request matching original only for historical or literature audit
+FULL(7).zip,ccf36d97e6f45878e3e1194cb2a8df1f4cea11ff36142cc36619cabea9505bcb,historical raw data,7.1,Researcher,external,private review only,request matching original only for historical or literature audit
+FULL(6).zip,988aed1fac68a90d3b311459dee38c8381c29db13dbe6e3d27892533eeb6b001,historical raw data,6.1,Researcher,external,private review only,request matching original only for historical or literature audit
+FULL_SHA256.txt,1e65f5304f7248b8220d71c8a75c4a3f39eec649b02bc1bc4f93ed6718fe9b45,archived evidence,7.1,Researcher,external,private review only,request matching original only for historical or literature audit
+FULL_VERIFY.json,90c72ab61d7e03ef3427adc6d5b1a3279f0a2e99a4b3b29bc74e2e13ba709ba2,archived evidence,7.1,Researcher,external,private review only,request matching original only for historical or literature audit
+20201216_Gultekin.pdf,ca0f1fd79936ba04bbf20f5eaeeb022ee9454cae1267b548f588ff81ea1bd29b,prior art,as received,Researcher,external,private review only,request matching original only for historical or literature audit
+BDD_Oliveira_1996(1).pdf,5d92f6180bd540f4228949f560df527406b7e3c0f5acfdb25894a8196a4df27e,prior art,as received,Researcher,external,private review only,request matching original only for historical or literature audit
+Band_ESS_2022(1).pdf,09e3057f59fafdf43bb3170803e5f644efb6faa5df202ea11531426a818f9d55,prior art,as received,Researcher,external,private review only,request matching original only for historical or literature audit
+SDDR_TCS03_web.pdf,0dfad5a5e8321c889748a60cf6f93648b9e329abf11cc778e8da97a145241f26,prior art,as received,Researcher,external,private review only,request matching original only for historical or literature audit
+Trellis_SITB_2019_Tezis(1).pdf,524ee0ff6e9ef8e90f7ff445ca36f15d88b2ea4bc99cda81a34fdff3de538a0b,prior art,as received,Researcher,external,private review only,request matching original only for historical or literature audit
+Trellis_SITB_2019_Tezis.pdf,524ee0ff6e9ef8e90f7ff445ca36f15d88b2ea4bc99cda81a34fdff3de538a0b,prior art,as received,Researcher,external,private review only,request matching original only for historical or literature audit
+OW_ESS_5_PDF(1).zip,572245c9063f864a9b40fc26157159e5f3502680262ec5a43d8f82a28e58567a,reference collection,as received,Researcher,external,private review only,request matching original only for historical or literature audit
+HANDOFF/MASTER_PROMPT.md,f9834348f720dac92896fcf4b652720135366652987c025c509eb0446e3e1cf6,build specification,8.0,Researcher,bundled,private review only,extract original starter
+protocol/protocol.json,7dbcc6b4b81e4ea7a71fd89e66f8c1198076bee8935240db421c349a6ffda988,frozen protocol,8.0,Researcher,bundled,private review only,extract original starter
+src/reference/protocol.json,dfb8b8f1e2840560c7fc2286cad989e801281a208715085592abcd8f3815820b,historical design,7.1,Researcher,bundled,private review only,extract original starter
+requirements.lock,3a4bc6e340674e744df74ef471bf200f4a8ab0a298fbb4927a2aa830ccf48bca,publication versions,8.0,Researcher,bundled,private review only,extract original starter
+wheel_manifest.json,75dfd7c031200ca9b0dcdd1ffbc4966e3aec49ea9c38465c9439ec38e2d60690,starter-only wheel checksums,8.0,Python package distributions,bundled,preserve upstream license,extract original starter
