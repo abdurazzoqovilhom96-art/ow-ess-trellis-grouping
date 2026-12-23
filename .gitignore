@@ -14,3 +14,5 @@ __pycache__/
 *.out
 *.toc
 *.synctex.gz
+# manuscript sources contain contact details; keep out of public history
+*.docx

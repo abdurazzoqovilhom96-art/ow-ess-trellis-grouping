@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article (when published) and this repository."
+title: "OW-ESS V9.1: cost of grouping boundary words in weight-two shaping trellises"
+type: software
+authors:
+  - family-names: Abdurazzokov
+    given-names: Ilkhom
+  - family-names: Radjabov
+    given-names: Sobirjon
+  - family-names: Ibragimov
+    given-names: Qobil
+  - family-names: Bobokulov
+    given-names: Chori
+  - family-names: Qurbonov
+    given-names: Normurod
+version: "9.1"
+date-released: "2026-12-21"
