@@ -5,7 +5,7 @@ of whether keeping whole groups at a fixed energy boundary can require more
 deterministic trellis states than free selection.
 
 **Paper:** *Cost of grouping boundary words in weight-two shaping trellises*
-(manuscript prepared for BEEI; not yet reviewed).
+(manuscript under preparation; not yet peer reviewed).
 
 > **Status:** working draft. External review, second-machine replication and
 > priority review are **pending**. Results hold only on the tested grid and do
